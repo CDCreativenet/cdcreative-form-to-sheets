@@ -1,0 +1,10 @@
+GNU GENERAL PUBLIC LICENSE
+Version 2, June 1991
+
+This plugin is licensed under the GNU General Public License, version 2
+or later. A full copy of the GPL-2.0 text is available at:
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+
+You may copy, distribute, and modify this software under those terms.
+Selling a copy does not remove the GPL obligations: recipients receive
+the same freedoms. There is NO WARRANTY. See DISCLAIMER.txt.

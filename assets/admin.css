@@ -1,0 +1,16 @@
+.cdc-fts-wrap { max-width: 1100px; }
+.cdc-fts-lead { font-size: 14px; max-width: 780px; }
+.cdc-fts-card { background: #fff; border: 1px solid #dcdcde; border-radius: 8px; padding: 16px 18px; margin: 16px 0; }
+.cdc-fts-card h2 { margin-top: 0; }
+.cdc-fts-ok { color: #0a7a32; font-weight: 600; }
+.cdc-fts-err { color: #b32d2e; }
+.cdc-fts-guide { background: #f6f7f7; }
+.cdc-fts-steps { margin: 8px 0 0 18px; }
+.cdc-fts-steps li { margin-bottom: 8px; }
+.cdc-fts-status-row { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
+.cdc-fts-dot { width: 16px; height: 16px; border-radius: 50%; display: inline-block; box-shadow: 0 0 0 3px rgba(0,0,0,.06); }
+.cdc-fts-dot-success { background: #1ea44a; }
+.cdc-fts-dot-fail { background: #c62828; }
+.cdc-fts-dot-idle { background: #9aa0a6; }
+.cdc-fts-push { margin: 0; }
+.cdc-fts-legal { font-size: 13px; color: #3c434a; }

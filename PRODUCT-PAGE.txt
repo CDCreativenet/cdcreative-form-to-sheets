@@ -1,0 +1,41 @@
+PRODUCT TITLE
+CD Creative Form to Sheets — Gravity Forms to Google Sheets (WordPress plugin)
+
+SHORT
+Send Gravity Forms entries to Google Sheets. One sheet per form or one workbook with a tab per form. Optional dedupe, green/red status, push button, failure email.
+
+LONG DESCRIPTION (WooCommerce / CDCreative.net)
+
+CD Creative Form to Sheets is a WordPress plugin for sites that already use Gravity Forms and want a live list in Google Sheets — events, gyms, churches, schools, lead forms — without paying a third-party automation tool per row.
+
+What you get
+• Live sync when someone submits a form
+• Backup timer (5 or 10 minutes) plus a Push now button
+• Green / red / idle status on the settings screen
+• Optional Name + Email dedupe (latest record wins)
+• Mode A: each form writes to its own spreadsheet
+• Mode B: every enabled form writes to one spreadsheet, each on its own tab
+• Email the WordPress admin (or another address) if a sync fails
+• Admin popup after a failure
+• Add-missing-rows and clear-tab-and-resync tools
+• The plugin only writes its destination tab. Other tabs stay yours.
+
+Requirements (not included)
+• WordPress 6.0+ and PHP 7.4+
+• Gravity Forms
+• A Google account and a free Google Cloud service account JSON key
+• Ability to share the spreadsheet with that service account as Editor
+
+What this is not
+• Not an official Gravity Forms or Google product
+• Not a “Sign in with Google” consumer app (by design — cron can run unattended)
+• Not a guarantee of uptime, security certification, or legal compliance
+• Not a substitute for reading DISCLAIMER.txt
+
+Price suggestion
+$5–$29 digital download. Optional paid install / training from CD Creative.
+
+Author
+CD Creative · CD Creative · https://cdcreative.net
+Development assistance: Grok (xAI)
+License: GPL-2.0-or-later. Use at your own risk.

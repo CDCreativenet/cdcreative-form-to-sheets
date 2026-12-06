@@ -1,0 +1,58 @@
+CD CREATIVE FORM TO SHEETS
+Disclaimer and limitation of liability
+Copyright (c) 2026 CD Creative / CD Creative (https://cdcreative.net)
+
+THIS SOFTWARE IS PROVIDED "AS IS" AND WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE, NON-INFRINGEMENT,
+SECURITY, AVAILABILITY, OR UNINTERRUPTED OPERATION.
+
+CD CREATIVE, CD CREATIVE, AND ANY CONTRIBUTORS (INCLUDING DEVELOPMENT
+ASSISTANCE BY GROK / xAI) SHALL NOT BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR EXEMPLARY DAMAGES ARISING FROM USE
+OR INABILITY TO USE THIS PLUGIN, INCLUDING LOSS OF DATA, LOST REGISTRATIONS,
+GOOGLE API QUOTA OR POLICY CHANGES, HOSTING FAILURES, OR THIRD-PARTY OUTAGES.
+
+USE OF THIS PLUGIN IS ENTIRELY AT YOUR OWN RISK.
+
+YOUR RESPONSIBILITIES (THE BUYER / SITE OPERATOR)
+
+1. You must hold a valid Gravity Forms license. This product does not include,
+   resell, or replace Gravity Forms.
+
+2. You must comply with Google’s API Terms of Service, Google Workspace
+   acceptable use, and any quotas or billing on your Google Cloud project.
+
+3. You are solely responsible for compliance with all applicable local, state,
+   provincial, national, and corporate laws and regulations, including privacy
+   and data-protection rules (examples: GDPR, UK GDPR, CCPA/CPRA, PIPEDA,
+   and similar). Personal data sent to Google Sheets is processed under YOUR
+   accounts and YOUR legal basis (consent, contract, legitimate interest, etc.).
+
+4. You must not use this plugin to collect or transfer data you are not
+   lawfully allowed to collect or transfer.
+
+5. You are responsible for securing the service account JSON key, WordPress
+   admin access, hosting, SSL, backups, and staff permissions.
+
+6. This plugin is a utility. It is not certified for any industry, event
+   sanctioning body, payment card standard, HIPAA, or government system.
+   No claim is made that it is suitable for every site or every country.
+
+7. Results depend on your form design, hosting cron, Google permissions, and
+   network conditions. “Push now” and scheduled sync can fail. Check the
+   status indicator. Do not treat a green light as a legal or operational
+   guarantee.
+
+NO SUPPORT OBLIGATION
+
+Purchase of this download does not create a support contract unless you
+separately hire CD Creative. Optional paid setup is available via
+https://cdcreative.net
+
+TRADEMARKS
+
+Gravity Forms is a trademark of Rocketgenius, Inc. Google and Google Sheets
+are trademarks of Google LLC. WordPress is a trademark of the WordPress
+Foundation. xAI and Grok are trademarks of xAI. CD Creative is not affiliated
+with those companies.
